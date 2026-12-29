@@ -1,0 +1,1 @@
+import{G as e,W as t,n,rt as r}from"./chunks/framework.DGfyNc8Z.js";var i=JSON.parse(`{"title":"Concepts","description":"","frontmatter":{},"headers":[],"relativePath":"concepts.md","filePath":"concepts.md"}`),a={name:`concepts.md`};function o(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",32)]])}var s=n(a,[[`render`,o]]);export{i as __pageData,s as default};
